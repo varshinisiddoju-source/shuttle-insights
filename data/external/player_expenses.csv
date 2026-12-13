@@ -1,0 +1,25 @@
+player_level,expense_category,frequency,estimated_cost_inr,data_type
+Beginner,Equipment,Annual,8000,Illustrative Estimate
+Beginner,Sportswear,Annual,6000,Illustrative Estimate
+Beginner,Coaching,Monthly,3000,Illustrative Estimate
+Beginner,Fitness,Monthly,1000,Illustrative Estimate
+Beginner,Nutrition,Monthly,2500,Illustrative Estimate
+Beginner,Medical,Monthly,500,Illustrative Estimate
+Beginner,Tournament,Annual,5000,Illustrative Estimate
+Beginner,Travel,Annual,8000,Illustrative Estimate
+Intermediate,Equipment,Annual,15000,Illustrative Estimate
+Intermediate,Sportswear,Annual,12000,Illustrative Estimate
+Intermediate,Coaching,Monthly,7000,Illustrative Estimate
+Intermediate,Fitness,Monthly,2500,Illustrative Estimate
+Intermediate,Nutrition,Monthly,4000,Illustrative Estimate
+Intermediate,Medical,Monthly,1500,Illustrative Estimate
+Intermediate,Tournament,Annual,15000,Illustrative Estimate
+Intermediate,Travel,Annual,25000,Illustrative Estimate
+Professional,Equipment,Annual,40000,Illustrative Estimate
+Professional,Sportswear,Annual,30000,Illustrative Estimate
+Professional,Coaching,Monthly,20000,Illustrative Estimate
+Professional,Fitness,Monthly,8000,Illustrative Estimate
+Professional,Nutrition,Monthly,10000,Illustrative Estimate
+Professional,Medical,Monthly,5000,Illustrative Estimate
+Professional,Tournament,Annual,60000,Illustrative Estimate
+Professional,Travel,Annual,100000,Illustrative Estimate

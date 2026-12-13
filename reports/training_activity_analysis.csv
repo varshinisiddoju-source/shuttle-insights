@@ -1,0 +1,16 @@
+player_level,training_activity,hours_per_week
+Beginner,Footwork Training,2
+Beginner,Match Practice,2
+Beginner,On-court Practice,6
+Beginner,Physical Fitness,3
+Beginner,Recovery,2
+Intermediate,Footwork Training,4
+Intermediate,Match Practice,4
+Intermediate,On-court Practice,10
+Intermediate,Physical Fitness,5
+Intermediate,Recovery,3
+Professional,Footwork Training,6
+Professional,Match Practice,7
+Professional,On-court Practice,15
+Professional,Physical Fitness,8
+Professional,Recovery,5

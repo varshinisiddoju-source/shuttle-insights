@@ -1,0 +1,4 @@
+model,accuracy,f1_score
+Baseline,50.81,67.38
+Logistic Regression,70.41,70.87
+Random Forest,66.28,66.05

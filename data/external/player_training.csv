@@ -1,0 +1,16 @@
+player_level,training_activity,hours_per_week,data_type
+Beginner,On-court Practice,6,Illustrative Estimate
+Beginner,Physical Fitness,3,Illustrative Estimate
+Beginner,Footwork Training,2,Illustrative Estimate
+Beginner,Match Practice,2,Illustrative Estimate
+Beginner,Recovery,2,Illustrative Estimate
+Intermediate,On-court Practice,10,Illustrative Estimate
+Intermediate,Physical Fitness,5,Illustrative Estimate
+Intermediate,Footwork Training,4,Illustrative Estimate
+Intermediate,Match Practice,4,Illustrative Estimate
+Intermediate,Recovery,3,Illustrative Estimate
+Professional,On-court Practice,15,Illustrative Estimate
+Professional,Physical Fitness,8,Illustrative Estimate
+Professional,Footwork Training,6,Illustrative Estimate
+Professional,Match Practice,7,Illustrative Estimate
+Professional,Recovery,5,Illustrative Estimate
